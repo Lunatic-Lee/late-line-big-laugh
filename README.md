@@ -1,7 +1,8 @@
 # late-line-big-laugh
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d)
-[![repo](https://img.shields.io/badge/github-late--line--big--laugh-lightgrey)](https://github.com/Lunatic-Lee/late-line-big-laugh)
+[![make.fun · u-adzinsyariif-late-line-big-laugh-5cda898d](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Lunatic-Lee/late-line-big-laugh/rank.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Lunatic-Lee/late-line-big-laugh/reward.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
 
 ## Entry
 
@@ -18,3 +19,7 @@ and verifies byte-for-byte equality before printing confirmation.
 ```sh
 python3 main.py
 ```
+
+## Bounty
+
+This entry is for the [Late Line, Big Laugh](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d) bounty on [make.fun](https://make.fun).
